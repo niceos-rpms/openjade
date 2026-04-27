@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:openjade:openjade:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc-c++",
+      "make",
+      "opensp-devel",
+      "perl",
+      "perl(Getopt::Std)",
+      "perl(POSIX)",
+      "sgml-common"
+    ],
+    "Provides": [
+      "jade = 1.3.2-1"
+    ],
+    "Requires": [
+      "sgml-common"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/openjade@1.3.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2b0f670d24b191ce2c5529135cd9d1183244880cbecbd8f73ae20c442dc45594",
+  "metadata_format": 2,
+  "package_dir": "openjade",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/openjade.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "openjade-1.3.2.tar.gz",
+        "gost12": "a8a75974d2090e8656afce8a5c590ae76867c9fcdf5fe5be85972bb78b668fec",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "openjade-1.3.2.tar.gz",
+        "remote_url": "http://download.sourceforge.net/openjade/openjade-1.3.2.tar.gz",
+        "sha256": "1d2d7996cc94f9b87d0c51cf0e028070ac177c4123ecbfd7ac1cb8d0b7d322d1",
+        "size": 894834,
+        "token": "http://download.sourceforge.net/openjade/openjade-1.3.2.tar.gz",
+        "wanted": "openjade-1.3.2.tar.gz"
+      },
+      {
+        "dst_name": "openjade-1.3.2-upstream-1.patch",
+        "gost12": "43f50303afd528cf7c099c0d89659b9d078ba872cb98b14111adb1cc1482c7ef",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "openjade-1.3.2-upstream-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.4/openjade-1.3.2-upstream-1.patch",
+        "sha256": "bccbeb193ae47f81d251b951218bc0a5d28eb3ceebe014e215be517ca4f49252",
+        "size": 668476,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.4/openjade-1.3.2-upstream-1.patch",
+        "wanted": "openjade-1.3.2-upstream-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3.2-1",
+    "gost12": "4d31283ef5f8a162600fd743ea680783d844661308d571d9c6565863a5dd2d7d",
+    "license": "DMIT",
+    "name_tag": "openjade",
+    "preprocessed_sha256": "b920e41bf0cf536e933b86d472248d62651634041265da0ab9d9fc44578fd907",
+    "release": "1",
+    "sha256": "be403ee73e12d99b04706bd9f9051844b464cb14984c2503ce7adee532178a7e",
+    "summary": "A DSSSL implementation",
+    "url": "http://openjade.sourceforge.net/",
+    "version": "1.3.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.sourceforge.net",
+      "openjade.sourceforge.net",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

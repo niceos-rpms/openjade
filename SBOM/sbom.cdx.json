@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://openjade.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "DMIT"
+          }
+        }
+      ],
+      "name": "openjade",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openjade"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "be403ee73e12d99b04706bd9f9051844b464cb14984c2503ce7adee532178a7e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b0f670d24b191ce2c5529135cd9d1183244880cbecbd8f73ae20c442dc45594"
+        }
+      ],
+      "purl": "pkg:rpm/openjade@1.3.2-1",
+      "type": "library",
+      "version": "1.3.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1d2d7996cc94f9b87d0c51cf0e028070ac177c4123ecbfd7ac1cb8d0b7d322d1"
+        }
+      ],
+      "name": "openjade-1.3.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://download.sourceforge.net/openjade/openjade-1.3.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openjade-1.3.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bccbeb193ae47f81d251b951218bc0a5d28eb3ceebe014e215be517ca4f49252"
+        }
+      ],
+      "name": "openjade-1.3.2-upstream-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.4/openjade-1.3.2-upstream-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openjade-1.3.2-upstream-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://openjade.sourceforge.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "DMIT"
+          }
+        }
+      ],
+      "name": "openjade",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openjade"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "be403ee73e12d99b04706bd9f9051844b464cb14984c2503ce7adee532178a7e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b0f670d24b191ce2c5529135cd9d1183244880cbecbd8f73ae20c442dc45594"
+        }
+      ],
+      "purl": "pkg:rpm/openjade@1.3.2-1",
+      "type": "library",
+      "version": "1.3.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
